@@ -22,5 +22,5 @@ Menu information is hierarchical:
 
 From a technical perspective, this whole thing is compacted to two fields in the Menu object:
 
-1. items - a list of [Item](https://github.com/wix/openrest4j/blob/master/openrest4j-api/src/main/java/com/openrest/v1_1/Item.java) objects.
-1. sections - a list of [MenuSection](https://github.com/wix/openrest4j/blob/master/openrest4j-api/src/main/java/com/openrest/v1_1/MenuSection.java) objects. Top-level menu sections refer to menus, with their "children" field as the list of menu-sections.
+1. items: a list of [Item](https://github.com/wix/openrest4j/blob/master/openrest4j-api/src/main/java/com/openrest/v1_1/Item.java) objects.
+1. sections: a list of [MenuSection](https://github.com/wix/openrest4j/blob/master/openrest4j-api/src/main/java/com/openrest/v1_1/MenuSection.java) objects. Top-level menu sections refer to menus, with their "children" field as the list of menu-sections.
