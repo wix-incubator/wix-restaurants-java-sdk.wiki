@@ -9,4 +9,5 @@ The API exposes the full functionality of the platform (there are no private API
 
 ## 3rd-party intagrations
 * [Food ordering services](Integrating-food-ordering-services-to-Wix-Restaurants)
+* [Payment gateways](Integrating-payment-gateways-to-Wix-Restaurants)
 * [POS](Integrating-POS-(point-of-sale)-systems-to-Wix-Restaurants)
