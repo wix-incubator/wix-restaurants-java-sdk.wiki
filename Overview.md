@@ -4,4 +4,5 @@ The Wix Restaurants API is is the canonical way to integrate with the [Wix Resta
 The API exposes the full functionality of the platform (there are no private APIs), and all Wix Restaurants products are developed on top of it.
 
 ## Getting started
-* [Protocol](Protocol)
+* [Protocol](../Protocol)
+* [Data structures](../Data-structures)
