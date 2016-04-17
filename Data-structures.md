@@ -24,3 +24,14 @@ From a technical perspective, this whole thing is compacted to two fields in the
 
 1. items: a list of [Item](https://github.com/wix/openrest4j/blob/master/openrest4j-api/src/main/java/com/openrest/v1_1/Item.java) objects.
 1. sections: a list of [MenuSection](https://github.com/wix/openrest4j/blob/master/openrest4j-api/src/main/java/com/openrest/v1_1/MenuSection.java) objects. Top-level menu sections refer to menus, with their "children" field as the list of menu-sections.
+
+## Order
+An [Order](https://github.com/wix/openrest4j/blob/master/openrest4j-api/src/main/java/com/openrest/v1_1/Order.java) object holds the information associated with a pickup or delivery:
+* ID
+* restaurant ID
+* customer contact information: name, phone, email
+* dispatch information: pickup or delivery (address), guaranteed times
+* ordered items
+* status: new, accepted, canceled
+
+Ordered items are represented as a list of [OrderItem](https://github.com/wix/openrest4j/blob/master/openrest4j-api/src/main/java/com/openrest/v1_1/OrderItem.java) objects, where each member refers to some menu item, and holds a (hierarchical) list of corresponding variation choices.
