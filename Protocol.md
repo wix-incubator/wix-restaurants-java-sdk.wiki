@@ -16,7 +16,7 @@ Likewise, error responses:
     {"error":"some_error_code","errorMessage":"some error message"}
 
 ## Example
-The following cURL command issues a [get_organization](https://github.com/wix/openrest4j/blob/master/openrest4j-api/src/main/java/com/openrest/v1_1/GetOrganizationRequest.java) request to retrieve the test restaurants info:
+The following cURL command issues a [get_organization](https://github.com/wix/openrest4j/blob/master/openrest4j-api/src/main/java/com/openrest/v1_1/GetOrganizationRequest.java) request to retrieve the test restaurant's info:
 
     curl -X "POST" -H "Content-Type: application/json" -d '{"type":"get_organization","organizationId":"8830975305376234"}' "https://api.openrest.com/v1.1"
 
