@@ -20,7 +20,7 @@ Example: [submitting a new order](https://github.com/wix/wix-restaurants-java-sd
 3rd-parties can register a webhook that gets called on any change in the order's status. If an order is not handled after a while, 3rd-parties can trigger their own "delayed order" notifications.
 
 ### Payment processing
-The Wix Restaurants API supports the common use-case where customers pay the 3rd-party service for the order, as opposed to paying the restaurant. The 3rd-party service can later settle the bill with the restaurant offline, minus the service fees.
+The Wix Restaurants API supports the common use-case where customers pay the 3rd-party service for the order, as opposed to paying the restaurant directly. The 3rd-party service can later settle the bill with the restaurant offline, minus the service fees.
 
 In this case, orders submitted to the restaurant should simply specify the payment method as "3rd-party credit".
 
