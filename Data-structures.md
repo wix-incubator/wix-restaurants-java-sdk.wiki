@@ -39,3 +39,13 @@ An [Order](https://github.com/wix/openrest4j/blob/master/openrest4j-api/src/main
 Ordered items are represented as a list of [OrderItem](https://github.com/wix/openrest4j/blob/master/openrest4j-api/src/main/java/com/openrest/v1_1/OrderItem.java) objects, where each member refers to some menu item, and holds a (hierarchical) list of corresponding variation choices.
 
 Example: [submitting a new order](https://github.com/wix/wix-restaurants-java-sdk/blob/master/wix-restaurants-java-examples/src/main/java/com/wix/restaurants/examples/SubmitOrderExample.java)
+
+# Additional data structures
+## LocalizedString
+The Wix Restaurants API is localized by design, and any user-generated string can vary between locales: from the restaurant's title to item descriptions.
+
+A localized string is simply a map between locales to values. For example, a restaurant's title may be represented as:
+
+    {"en_US":"The Testaurant","fr_FR":"Le Testaurant","he_IL":"המבדקה"}
+
+API users should display the value associated with their locale of choice, falling back to the value associated with the restaurant's default locale (as specified by Restaurant.locale) which is guaranteed to always exist.
