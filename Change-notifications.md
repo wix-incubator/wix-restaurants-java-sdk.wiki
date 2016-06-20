@@ -5,7 +5,7 @@ WebHooks endpoints must be valid HTTPS URLs that accept POST requests with `appl
 
 By design, notifications only indicate where the change was. To find out what changed, receivers must make a separate request to the Wix Restaurants API and retrieve the latest relevant data. This avoids many data inconsistency issues that may result from temporary communication errors, and allows request throttling on both ends.
 
-To avoid retries, WebHooks must answer with the following within 10 seconds of receiving the notification:
+WebHooks must answer with the following within 10 seconds of receiving the notification, or the notification will be retried a few times:
 
     {"value":{}}
 
