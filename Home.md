@@ -6,6 +6,7 @@ The API exposes the full functionality of the platform (there are no private API
 ## Getting started
 * [Protocol](Protocol)
 * [Data structures](Data-structures)
+* [Change notifications](Change-notifications)
 
 ## 3rd-party intagrations
 * [Food ordering services](Integrating-food-ordering-services-to-Wix-Restaurants)
