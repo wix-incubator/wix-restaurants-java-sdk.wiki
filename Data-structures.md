@@ -44,7 +44,7 @@ Example: [submitting a new order](https://github.com/wix/wix-restaurants-java-sd
 ## LocalizedString
 The Wix Restaurants API is localized by design, and any user-generated string can vary between locales: from the restaurant's title to item descriptions.
 
-A localized string is simply a map between locales to values. For example, a restaurant's title may be represented as:
+A localized string is simply a map from locales to values. For example, a restaurant's title may be represented as:
 
     {"en_US":"The Testaurant","fr_FR":"Le Testaurant","he_IL":"המבדקה"}
 
