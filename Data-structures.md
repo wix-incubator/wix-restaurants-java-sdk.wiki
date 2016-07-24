@@ -48,4 +48,4 @@ A localized string is simply a map from locales to values. For example, a restau
 
     {"en_US":"The Testaurant","fr_FR":"Le Testaurant","he_IL":"המבדקה"}
 
-API users should display the value associated with their locale of choice, falling back to the value associated with the restaurant's default locale (as specified by Restaurant.locale) which is guaranteed to always exist.
+API users should display the value associated with their locale of choice, falling back to the value associated with the restaurant's default locale (as specified by `Restaurant.locale`) which is guaranteed to always exist.
