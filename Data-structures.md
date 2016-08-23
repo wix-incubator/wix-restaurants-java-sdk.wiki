@@ -9,7 +9,7 @@ A [Restaurant](https://github.com/wix/openrest4j/blob/master/openrest4j-api/src/
 * Delivery areas
 * ... and more
 
-See also: [Finding your restaurant's id](Finding-your-restaurant's-id)
+See: [Finding your restaurant's id](Finding-your-restaurant's-id)
 
 ## Menu
 A [Menu](https://github.com/wix/openrest4j/blob/master/openrest4j-api/src/main/java/com/openrest/v1_1/Menu.java) object holds the complete menu information for a Restaurant.
