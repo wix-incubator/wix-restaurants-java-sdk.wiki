@@ -5,6 +5,7 @@ The API exposes the full functionality of the platform (there are no private API
 
 ## Getting started
 * [Protocol](Protocol)
+* [Authorization](Authorization)
 * [Data structures](Data-structures)
 * [Change notifications](Change-notifications)
 
