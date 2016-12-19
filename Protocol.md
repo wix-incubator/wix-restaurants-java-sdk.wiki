@@ -1,7 +1,7 @@
 # Protocol
 The Wix Restaurants API is a JSON-RPC variant with a single endpoint:
 
-    https://api.openrest.com/v1.1
+    https://api.wixrestaurants.com/v1.1
 
 Requests are POSTed as JSON objects:
 
@@ -18,7 +18,7 @@ Likewise, error responses:
 ## Example
 The following cURL command issues a [get_organization](https://github.com/wix/openrest4j/blob/master/openrest4j-api/src/main/java/com/openrest/v1_1/GetOrganizationRequest.java) request to retrieve the test restaurant's info:
 
-    curl -X "POST" -H "Content-Type: application/json" -d '{"type":"get_organization","organizationId":"8830975305376234"}' "https://api.openrest.com/v1.1"
+    curl -X "POST" -H "Content-Type: application/json" -d '{"type":"get_organization","organizationId":"8830975305376234"}' "https://api.wixrestaurants.com/v1.1"
 
 A successful response returns a [Restaurant](https://github.com/wix/openrest4j/blob/master/openrest4j-api/src/main/java/com/openrest/v1_1/Restaurant.java) value:
 
