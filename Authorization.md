@@ -28,7 +28,7 @@ To retrieve a Wix app instance,
 1. Open the Wix editor
 2. Double-click on one of the Wix Restaurants apps to open its settings dialog
 3. Right click anywhere in this dialog, and choose "View page source"
-4. A new tab should open with a URL that looks like ```view-source:https://restaurants.wix.com/...&instance=XXX&...```
+4. A new tab should open with a URL that looks like ```view-source:https://apps.wixrestaurants.com/...&instance=XXX&...```
 5. Note the instance query parameter value (```XXX``` above)
 
 We are aware of how cumbersome this is, and are working on ways to improve the flow.
