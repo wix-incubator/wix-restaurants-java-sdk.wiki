@@ -1,3 +1,3 @@
-Payment gateways that wish to add themselves to Wix Restaurants can do so by implementing Wix's simple payment gateway SPI.
+Payment gateways that wish to add themselves to Wix Restaurants can do so by implementing [libpay](https://github.com/wix/libpay), Wix's simple payment gateway SPI.
 
-This SPI is currently available for select partners, email dannyl@wix.com for details.
+This is currently available for select partners, email dannyl@wix.com for details.
